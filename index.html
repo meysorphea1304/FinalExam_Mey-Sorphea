@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechCon 2026</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-dark bg-dark navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">TechCon 2026</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Speakers</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="bg-primary text-white text-center py-5">
+  <div class="container">
+    <h1>Welcome to TechCon 2026</h1>
+    <p>Join the biggest tech conference of the year</p>
+    <button class="btn btn-light" data-bs-toggle="modal" data-bs-target="#registerModal">
+      Register Now
+    </button>
+  </div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="registerModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Register</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+          <div class="form-floating mb-3">
+            <input type="text" class="form-control" placeholder="Name">
+            <label>Name</label>
+          </div>
+
+          <div class="form-floating mb-3">
+            <input type="email" class="form-control" placeholder="Email">
+            <label>Email</label>
+          </div>
+
+          <button class="btn btn-primary w-100">Submit</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Speakers Section -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">Speakers</h2>
+
+  <div class="row">
+    <!-- Card 1 -->
+    <div class="col-lg-3 col-md-6 col-12 mb-4">
+      <div class="card">
+        <img src="https://i.pinimg.com/1200x/cd/41/10/cd411079402a221a3659df9ac494734e.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Speaker 1</h5>
+          <p>Expert in AI</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-lg-3 col-md-6 col-12 mb-4">
+      <div class="card">
+        <img src="https://i.pinimg.com/1200x/5e/f6/4c/5ef64c137e646b87f0eda814430457fc.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Speaker 2</h5>
+          <p>Web Developer</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-lg-3 col-md-6 col-12 mb-4">
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/20/0b/1a/200b1ad6a115acb72f71fe39f63fffa4.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Speaker 3</h5>
+          <p>Cyber Security</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-lg-3 col-md-6 col-12 mb-4">
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/1a/68/86/1a68867b45db327e953329e7e8d18e7a.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h5>Speaker 4</h5>
+          <p>Cloud Engineer</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">FAQ</h2>
+
+  <div class="accordion" id="faq">
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">
+          What is TechCon?
+        </button>
+      </h2>
+      <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+        <div class="accordion-body">
+          Tech conference about latest technologies.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">
+          Where is it?
+        </button>
+      </h2>
+      <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+        <div class="accordion-body">
+          Phnom Penh, Cambodia.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
